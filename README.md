@@ -1,178 +1,122 @@
 <div align="center">
 
-# Jay
+# Systems that turn intent into verified work
 
-### AI systems engineering · evaluation · reliable agent infrastructure
+**AI agent infrastructure · product engineering · applied research · creative systems**
 
-I build systems where **evidence, uncertainty, time, state, and authority are part of correctness.**
+I build software that makes autonomous execution more useful, observable, and accountable — then put it to work on real products.
 
-[Portfolio](https://www.jaysystems.dev) · [GitHub](https://github.com/jayjz) · [Email](mailto:jay@jaysystems.dev)
+[Portfolio](https://www.jaysystems.dev) · [Explore projects](https://www.jaysystems.dev/work/)
 
 </div>
 
 ---
 
-## What I work on
+## Current focus
 
-Most of my recent work asks some version of the same question:
+My work has shifted from evaluating individual AI agents to engineering **systems that coordinate agents, verify their output, manage constrained resources, and deliver usable products.**
 
-> **How do we make increasingly autonomous AI systems cheaper and more capable without making their behavior harder to measure, reproduce, or control?**
-
-I approach that through evaluation infrastructure, deterministic verification, selective prediction, constrained execution, local inference, and explicit authority boundaries.
-
-A recurring pattern is:
-
-```text
-observation
-→ bounded decision
-→ authority
-→ evidence
-→ independent verification
-→ accept, abstain, or escalate
+```mermaid
+flowchart LR
+    A[Intent] --> B[Structured mission]
+    B --> C[Admission & dispatch]
+    C --> D[Bounded execution]
+    D --> E[Independent verification]
+    E --> F{Evidence}
+    F -->|Pass| G[Deliver]
+    F -->|Fail| H[Revise or escalate]
+    H --> B
 ```
 
-I prefer systems that preserve failures, expose uncertainty, separate proposal from authority, and leave enough evidence for someone other than the producing system to evaluate what happened.
+The objective is to reduce human coordination overhead without surrendering control over cost, state, quality, or authority.
 
-## Selected systems
+## Agent infrastructure
 
-### [SHAD0W](https://github.com/jayjz/SHAD0W)
+### LOTR — Local Operational Task Runner
 
-**Causal quantitative research and execution infrastructure**
+**Local-first orchestration and workflow control plane**
 
-A deterministic research system built around the idea that **time is part of correctness**.
+A Windows-first orchestration system for scheduling project missions, governing execution, coordinating worker handoffs, and verifying artifacts against a durable, append-only ledger.
 
-SHAD0W separates observations, information availability, strategy proposals, execution eligibility, lifecycle state, transaction costs, risk authority, and evaluation. Current work includes reproducible market-data contracts, chronological simulation, quote-side execution economics, independent paper-risk authorization, Alpaca live-data shadowing, and fail-closed broker recovery design.
+- Deterministic scheduling, mission succession, and crash recovery
+- Process-contained execution, revision-pinned verification, and SHA-256 evidence binding
+- Palantír command center for resource telemetry, queue state, and blocked-reason visibility
+- Cross-agent handoffs, structured mission intake, and resource-aware admission
+- Fail-closed provider safeguards governing quota, spending, and local GPU constraints
 
-```text
-data → features → strategy → causal timeline
-     → independent risk → execution → reconciliation → evaluation
-```
+The current control plane supports bounded local verification. Frontier-provider dispatch remains gated pending reliable runtime and billing attestations.
 
-The goal is not to make trading claims. It is to make temporal leakage, invalid execution assumptions, and unsupported conclusions difficult to express.
+**Python · SQLite · Windows · orchestration · verification · resource governance**
 
-**Python · typed domain contracts · causal simulation · risk boundaries · immutable evidence**
+*Infrastructure in active development.*
+
+### [Prompt Magic](https://promptmagic.jaysystems.dev)
+
+**Prompt and specification engineering**
+
+A structured lexicon, prompt composer, and review toolkit that turns ambiguous instructions into explicit objectives, constraints, acceptance criteria, and verification requirements. It includes an offline CLI and reusable, domain-specific operation vocabulary.
+
+Rather than treating prompting as a collection of magic phrases, I approach it as a specification and interface-design problem.
 
 ---
 
-### [TEMPER](https://github.com/jayjz/TEMPER)
+## Products & applied engineering
 
-**Specialist models, calibrated abstention, verification, and selective escalation**
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **BibleMap** | Immersive Scripture, history, geography, and art exploration; source-backed encounters, interactive maps, and cinematic storytelling. | [Web](https://biblemap.jaysystems.dev) · [Source](https://github.com/jayjz/biblemap) |
+| **ShopClose** | HVAC closeout review workbench that surfaces possible invoice omissions with traceable note evidence and human review. | [Demo](https://shopclose.jaysystems.dev) · [Source](https://github.com/jayjz/shopclose) |
+| **ThermalLedger / HVAC OpsForge** | Read-only operations co-pilot for scheduling, inventory, receivables, and risk triage, with explicit data provenance. | [Demo](https://hvacforge.streamlit.app/) · [Source](https://github.com/jayjz/hvac-ops-agent) |
+| **Truck Ready HVAC** | Pre-departure parts readiness and offline checklist exports for technicians; a focused field workflow rather than a sprawling platform. | [Source](https://github.com/jayjz/truck-ready-hvac) |
 
-TEMPER studies whether recurring bounded decisions handled by expensive general-purpose models can progressively move to smaller specialized models without sacrificing measurable system-level reliability.
+These projects span deployed web experiences, bounded demonstrations, and active development. A functioning demo is not proof of production readiness, operational savings, or adoption.
 
-Its north-star question is:
+## Creative engineering
 
-> **What is the cost per verified correct decision?**
+### WIZARD Studios
 
-The research infrastructure freezes dataset identity, splits, model revisions, seeds, predictions, manifests, and evidence before stronger claims are allowed.
+**Computational cinema, visual storytelling, and repeatable media production**
 
-Current work has established the research foundation and reproducible B0/B1/B2 baselines for EXP-0001. Calibration, abstention, selective routing, and system-level economics remain experimental rather than assumed.
+I explore the intersection of mathematics, physics, philosophy, faith, and animation through original films and visual experiments.
 
-**Python · PyTorch · scikit-learn · calibration · selective prediction · reproducible experimentation**
+- **Everything Is Fine** — an original rubber-hose animated satire of automation, bureaucracy, and modern life.
+- **Mathematical cinema** — visual explorations of geometry, chaos, resonance, and other scientific ideas.
+- **Production infrastructure** — reusable character assets, authored animation, deterministic compositing, frame-locked Foley, and automated media verification.
 
----
+[Watch on YouTube](https://www.youtube.com/@frankensteinaibuildz)
 
-### [CipherLoop](https://github.com/jayjz/CipherLoop) → [TraceForge](https://github.com/jayjz/TraceForge)
+## Research foundation
 
-**Evidence-producing security agent + independent evaluator**
+Earlier research continues to inform the infrastructure and products I build today.
 
-CipherLoop explores reliable tool-using agents under constrained context, privacy, and execution boundaries.
-
-It combines sandboxed execution, deterministic compression, static analysis, AST-backed validation, durable trajectories, and source-backed evidence.
-
-TraceForge is deliberately separate: it evaluates produced artifacts without importing or trusting the producing agent.
-
-```text
-agent execution
-→ durable trajectory
-→ evidence contract
-→ independent ingestion
-→ provenance / integrity checks
-→ evaluation
-```
-
-The core principle:
-
-> **Build agents that leave enough evidence to be independently evaluated.**
-
-**Python · LangGraph · Docker · Semgrep · AST analysis · provenance · evaluation infrastructure**
-
----
-
-### [AetherForge](https://github.com/jayjz/aetherforge)
-
-**Resource governance for autonomous agents on consumer hardware**
-
-AetherForge treats local compute as an explicitly governed resource rather than an unlimited implementation detail.
-
-The control plane sits between agents and inference engines and makes admission, queue, economic, context, and thermal constraints machine-readable.
-
-Verified work includes deterministic strategy admission, economic rejection, thermal locking, queue saturation, and structured failure responses under mock isolation.
-
-```text
-agent request
-→ resource state
-→ admission policy
-→ accept / reject / defer
-→ observable reason
-```
-
-The longer-term problem is reliable autonomous inference on hardware where VRAM, latency, temperature, and concurrency are real constraints.
-
-**Python · FastAPI · admission control · backpressure · local inference · resource governance**
-
-## Selected experiments & tools
-
-| Project                                                                       | Question                                                                                                                                                  |
-| ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [thelight](https://github.com/jayjz/thelight)                                 | How should causal research, typed model assistance, durable PAPER execution, and broker reconciliation interact without giving a model trading authority? |
-| [Crossinghouse](https://github.com/jayjz/crossinghouse)                       | When can inexpensive execution + deterministic verification replace a more capable model, and when should the system escalate?                            |
-| [Evidence Strategy Skills](https://github.com/jayjz/evidence-strategy-skills) | Do reusable agent procedures measurably improve decisions, or merely add prompting complexity?                                                            |
-| [Unhinged Agent](https://github.com/jayjz/unhinged-agent)                     | How should a local voice pipeline handle cancellation, barge-in, and asynchronous state?                                                                  |
-| [Sightglass](https://github.com/jayjz/sightglass)                             | What should an operator be able to observe and approve while an agent is running?                                                                         |
-| [Fracture](https://github.com/jayjz/fracture)                                 | How do graph-based agents fail and recover under deliberately injected faults?                                                                            |
-| [Truck Ready HVAC](https://github.com/jayjz/truck-ready-hvac)                 | What does offline-first field software look like when designed from actual trade-work constraints?                                                        |
+| System | Research focus |
+| --- | --- |
+| [CipherLoop](https://github.com/jayjz/CipherLoop) / [TraceForge](https://github.com/jayjz/TraceForge) | Evidence-producing tool agents and independent evaluation. |
+| [TEMPER](https://github.com/jayjz/TEMPER) | Specialist models, selective prediction, calibrated abstention, and the cost per verified correct decision. |
+| [SHAD0W](https://github.com/jayjz/SHAD0W) | Causal quantitative research, chronological simulation, risk boundaries, and execution integrity. |
+| [AetherForge](https://github.com/jayjz/aetherforge) | Admission control, backpressure, and resource governance for local inference. |
+| [Crossinghouse](https://github.com/jayjz/crossinghouse) | Bounded model execution, deterministic checks, and selective escalation. |
+| [Machine-Native Systems](https://github.com/jayjz/machine-native-systems) | Research into systems designed around machine-readable contracts, evidence, and verification. |
 
 ## Engineering principles
 
-```text
-make the contract explicit
-→ isolate authority
-→ preserve evidence
-→ test failure paths
-→ measure behavior
-→ keep the claim no larger than the proof
-```
+- **Separate proposal from authority.**
+- **Make failure, uncertainty, and resource constraints observable.**
+- **Preserve enough evidence for independent verification.**
+- **Treat time, identity, and state as part of correctness.**
+- **Do not confuse implementation, testing, deployment, and validated outcomes.**
+- **Keep the claim no larger than the proof.**
 
-* Evidence over demos
-* Verification independent of generation
-* Explicit uncertainty and abstention
-* Determinism where it improves trust
-* Fail-closed critical boundaries
-* Time and state are part of correctness
-* Complexity has to earn its place
-* Human authority remains visible
+My background in field operations informs the way I build: unreliable connectivity, incomplete information, operational handoffs, and resource constraints are normal conditions, not edge cases.
 
 ## Working stack
 
-**Python · TypeScript · SQL · FastAPI · Pydantic · LangGraph · Docker · PostgreSQL · Redis · WebSockets · SSE · GitHub Actions · Ollama · llama.cpp**
-
-Current areas:
-
-**AI evaluation · agent infrastructure · backend/platform engineering · selective prediction · local inference · security · deterministic systems**
-
-## Background
-
-I came to software after more than a decade working in HVAC and construction operations.
-
-That experience still shapes how I build systems: incomplete information, constrained resources, unreliable connectivity, operator handoffs, and failure states are normal operating conditions—not edge cases.
-
-B.B.A., University of Massachusetts Lowell.
+**Python · TypeScript · React · Next.js · FastAPI · Pydantic · SQLite · PostgreSQL · Streamlit · Expo · Docker · GitHub Actions · Ollama · Blender · FFmpeg**
 
 ---
 
 <div align="center">
 
-[**jaysystems.dev**](https://www.jaysystems.dev) · [**github.com/jayjz**](https://github.com/jayjz)
+[**jaysystems.dev**](https://www.jaysystems.dev)
 
 </div>
